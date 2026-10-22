@@ -106,6 +106,9 @@ matches:
     replace: "herdr server stop; until ! herdr status server 2>&1 | grep -q 'status: running'; do sleep 0.5; done; herdr"
   - triggers: [";herdrplugins ", ";herdrup ", ";hu "] # update all herdr plugins
     replace: "herdr plugin update -y"
+# npm
+  - triggers: [";npmup ", ";npmu "] # update all global npm packages
+    replace: "npm update -g"
 # https://github.com/andornaut/keylight
 ## get IP (e.g. 192.168.1.100) by typing 'keylight' in terminal
   - triggers: [";keylighton ", ";kon "]
