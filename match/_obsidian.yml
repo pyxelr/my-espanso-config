@@ -17,7 +17,7 @@ matches:
     replace: "&emsp;•"
   - trigger: ";bold "
     replace: "<b>$|$</b>"
-  - trigger: ";u " # underline
+  - trigger: ";under " # underline
     replace: "<u>$|$</u>"
   - trigger: ";bu " # bold and underline
     replace: "<b><u>$|$</u></b>"
@@ -97,15 +97,15 @@ matches:
     replace: "<font style=\"color: #E2B279\">$|$</font>"
   - trigger: ";so " # strong orange
     replace: "<font style=\"color: #FFA500\">$|$</font>"
-  - trigger: ";pu " # purple
+  - trigger: ";pur " # purple
     replace: "<font style=\"color: #9271BB\">$|$</font>"
-  - trigger: ";pi " # pink
+  - trigger: ";pk " # pink
     replace: "<font style=\"color: #FFC0CB\">$|$</font>"
   - trigger: ";q " # quality (default)
     replace: "<font style=\"color: #858FB1\">$|$</font>"
   - trigger: ";r " # red
     replace: "<font style=\"color: #FF6666\">$|$</font>"
-  - trigger: ";t " # teal
+  - trigger: ";tl " # teal
     replace: "<font style=\"color: #40B5AD\">$|$</font>"
   - trigger: ";y " # yellow
     replace: "<font style=\"color: #ECC100\">$|$</font>"

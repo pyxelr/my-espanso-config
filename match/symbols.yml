@@ -33,6 +33,10 @@ matches:
 # ===== MISC SYMBOLS =====
   - trigger: ";tick "
     replace: "✓"
+  - triggers: [";cross ", ";xmark "]
+    replace: "✗"
+  - triggers: [";implies ", ";=> "]
+    replace: "⇒"
   - trigger: ";section "
     replace: "§"
 # ===== LEGAL =====
@@ -56,7 +60,7 @@ matches:
     replace: "≤"
   - triggers: [";moreorequal ", ";>= "]
     replace: "≥"
-  - triggers: [";notequal ", ";<> "]
+  - triggers: [";notequal ", ";!= "]
     replace: "≠"
   - trigger: ";approx "
     replace: "≈"
@@ -78,7 +82,7 @@ matches:
     replace: "°"
   - trigger: ";pii "
     replace: "π"
-  - triggers: [";sigma ", ";summation "]
+  - triggers: [";summation ", ";bigsigma "]
     replace: "∑"
   - trigger: ";integral "
     replace: "∫"
@@ -161,7 +165,11 @@ matches:
   - trigger: ";beta "
     replace: "β"
   - trigger: ";delta "
+    replace: "δ"
+  - trigger: ";Delta "
     replace: "Δ"
+  - trigger: ";epsilon "
+    replace: "ε"
   - trigger: ";gamma "
     replace: "γ"
   - trigger: ";lambda "
@@ -174,7 +182,11 @@ matches:
     replace: "Ω"
   - trigger: ";phi "
     replace: "φ"
+  - trigger: ";rho "
+    replace: "ρ"
   - trigger: ";sigma "
     replace: "σ"
+  - trigger: ";tau "
+    replace: "τ"
   - trigger: ";theta "
     replace: "θ"
